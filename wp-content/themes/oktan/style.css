@@ -1,0 +1,197 @@
+/*
+Theme Name: Oktan
+Theme URI: http://webdesign-finder.com/oktan
+Author: WPRollers
+Author URI: https://themeforest.net/user/wprollers
+Description: Oktan - Oil & Gas Industry WordPress Theme
+Version: 1.3.0
+Tested up to: 5.5
+Requires PHP: 5.6.0
+License: Commercial
+License URI: http://themeforest.net/licenses/regular_extended
+Tags: custom-header, left-sidebar, right-sidebar, post-formats, full-width-template
+Text Domain: oktan
+Domain Path: /languages
+
+This theme uses great Unyson Framework to make best user experience
+
+see css/main.css for all of the styles
+*/
+
+
+/*
+** WordPress Required
+*/
+.alignnone {
+    margin: 5px 20px 20px 0;
+    clear: both;
+}
+
+.aligncenter,
+div.aligncenter {
+    display: block;
+    margin: 5px auto 5px auto;
+}
+
+.alignright {
+    float: right;
+    margin: 5px 0 20px 20px;
+}
+
+.alignleft {
+    float: left;
+    margin: 5px 20px 20px 0;
+}
+
+a img.alignright {
+    float: right;
+    margin: 5px 0 20px 20px;
+}
+
+a img.alignnone {
+    margin: 5px 20px 20px 0;
+}
+
+a img.alignleft {
+    float: left;
+    margin: 5px 20px 20px 0;
+}
+
+a img.aligncenter {
+    display: block;
+    margin-left: auto;
+    margin-right: auto
+}
+
+.gallery-caption,
+.wp-caption {
+    background: #fff;
+    border: 1px solid #f0f0f0;
+    max-width: 96%;
+    /* Image does not overflow the content area */
+    padding: 5px 3px 10px;
+    text-align: center;
+}
+
+.wp-caption.alignnone {
+    margin: 5px 20px 20px 0;
+}
+
+.wp-caption.alignleft {
+    margin: 5px 20px 20px 0;
+}
+
+.wp-caption.alignright {
+    margin: 5px 0 20px 20px;
+}
+
+.wp-caption img {
+    border: 0 none;
+    height: auto;
+    margin: 0;
+    max-width: 98.5%;
+    padding: 0;
+    width: auto;
+}
+
+.wp-caption p.wp-caption-text {
+    font-size: 11px;
+    line-height: 17px;
+    margin: 0;
+    padding: 0 4px 5px;
+}
+
+/* Text meant only for screen readers. */
+.screen-reader-text {
+    clip: rect(1px, 1px, 1px, 1px);
+    position: absolute !important;
+    white-space: nowrap;
+    height: 1px;
+    width: 1px;
+    overflow: hidden;
+}
+
+.screen-reader-text:focus {
+    clip: auto !important;
+    display: block;
+    font-weight: bold;
+    height: auto;
+    left: 5px;
+    line-height: normal;
+    padding: 15px 23px 14px;
+    text-decoration: none;
+    top: 5px;
+    width: auto;
+    z-index: 100000;
+    /* Above WP toolbar. */
+}
+
+.sticky,
+.bypostauthor {
+    position: relative;
+}
+
+.wp-block-quote.is-style-large {
+    margin: 60px 0;
+    padding: 60px 10% 60px 20.5%;
+}
+
+blockquote.wp-block-quote:before {
+    display: none;
+}
+
+blockquote.wp-block-quote {
+    margin-top: 0;
+}
+
+.wp-block-archives.wp-block-archives-dropdown select {
+    margin-bottom: 15px;
+}
+
+.page_footer.ds .widget.widget_nav_menu ul li a:hover {
+    color: #fff;
+    opacity: 0.8;
+}
+
+#post-1158 #attachment_612[style="width:650px;"],
+#post-1158 #attachment_612[style="width:650px;"]+p {
+    display: none;
+}
+
+.single-post.vertical-item .item-content blockquote.wp-block-quote {
+    padding: 10px;
+    margin: 0;
+}
+
+.trackback .edit-link,
+.pingback .edit-link {
+    float: right;
+}
+
+
+.wp-block-cover-image-text,
+.wp-block-cover-text,
+section.wp-block-cover-image h2 {
+    color: #fff !important;
+}
+
+.wp-block-button {
+    margin-bottom: 10px;
+}
+
+.wp-block-cover.has-background-dim-60.has-background-dim-60 a:hover {
+    color: #fff !important;
+    opacity: 0.8;
+}
+
+.post .gallery.gallery-columns-2.gallery-size-thumbnail .gallery-item figcaption {
+    max-width: 96%;
+}
+
+form.wp-block-search {
+    flex-wrap: nowrap;
+}
+
+ul.wp-block-rss {
+    list-style-position: inherit;
+}
